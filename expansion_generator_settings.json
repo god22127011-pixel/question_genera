@@ -1,0 +1,12 @@
+{
+    "count": "10",
+    "domain": "非零整數 [-5,5]",
+    "algebra": "x",
+    "pool": "x",
+    "template": "s(ax+a)(ax+a)",
+    "probability": "1",
+    "random_mode": "真隨機",
+    "seed": "",
+    "balanced_targets": "",
+    "symbol_table": "{\"*\": [\"number\", \"非零整數 [-5,5]\"], \"x\": [\"algebra\", \"x\"], \"y\": [\"algebra\", \"y\"]}"
+}
